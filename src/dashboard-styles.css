@@ -1,0 +1,155 @@
+
+.dashboard-content {
+    padding: 30px;
+    background-color: #f8f9fa; /* Fundo claro para o conteúdo do dashboard */
+    flex-grow: 1; /* Garante que o dashboard ocupe o espaço restante */
+}
+
+.dashboard-title {
+    color: #1114ce;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Estilo Básico para todos os cards */
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+
+.metrics-area {
+    display: flex;
+    gap: 20px; /* Espaçamento entre os cards */
+    margin-bottom: 30px;
+    align-items: flex-start; /* Alinha no topo */
+}
+
+/* Card de Busca/Seleção (Passo 8) */
+.search-card {
+    width: 200px; /* Largura definida para o card de seleção */
+    min-height: 200px;
+}
+
+.search-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.search-card input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.model-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.model-list li {
+    padding: 5px 0;
+    font-size: 14px;
+    cursor: pointer;
+    color: #6c757d;
+}
+
+.model-list li:hover {
+    color: #000;
+    font-weight: bold;
+}
+
+/* Container dos Cards de Métricas (Total de Vendas, etc.) */
+.metric-cards-container {
+    display: flex;
+    flex-grow: 1; /* Ocupa o restante do espaço */
+    gap: 20px;
+}
+
+/* Estilo individual de cada Card de Métrica (Passo 9) */
+.metric-card {
+    flex: 1; /* Divide o espaço igualmente entre os 3 cards */
+    text-align: center;
+}
+
+.metric-card p {
+    color: #6c757d;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.metric-value {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color:  #1114ce;
+}
+
+/* ------------------------------------- */
+/* Seção 2: Imagem e Tabela (Passos 10 e 11) */
+/* ------------------------------------- */
+
+.data-display-area {
+    display: flex;
+    gap: 30px;
+}
+
+/* Imagem do Veículo (Passo 10) */
+.vehicle-image-container {
+    width: 450px; /* Largura definida para a área da imagem */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vehicle-image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Tabela de Dados (Passo 11) */
+.data-table-container {
+    flex-grow: 1; /* Ocupa o restante do espaço horizontal */
+}
+
+.table-search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Inclui padding e border na largura total */
+}
+
+.vehicle-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    overflow: hidden; /* Garante que bordas do container sejam arredondadas */
+}
+
+.vehicle-data-table th, .vehicle-data-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.vehicle-data-table th {
+    background-color: #e9ecef; /* Fundo cinza claro para o cabeçalho */
+    font-weight: bold;
+    color: #495057;
+}
+
+.vehicle-data-table tbody tr:hover {
+    background-color: #f0f0f0;
+}

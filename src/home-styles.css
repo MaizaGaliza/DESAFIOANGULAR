@@ -1,0 +1,127 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    background-color: #fff;
+    background-image: url('img/ranger1.png'); 
+    background-size: cover; /* Cobre todo o fundo */
+    background-position: center; /* Centraliza a imagem */
+    filter: brightness(0.95); 
+}
+
+.sidebar {
+    width: 250px; 
+    height: 100vh; 
+    background-color: #333; 
+    color: white;
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    /* No protótipo a sidebar parece estar minimizada ou oculta inicialmente. 
+       Este código mostra ela aberta. */
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.sidebar li a:hover {
+    background-color: #555; /* Cor um pouco mais clara ao passar o mouse */
+}
+
+.nav-header {
+    padding: 10px 20px;
+    font-weight: bold;
+    color: #4CAF50; /* Cor verde para destaque (opcional) */
+    margin-bottom: 10px;
+}
+
+/* ------------------------------------- */
+/* Conteúdo Principal (Header e Área Central) */
+/* ------------------------------------- */
+
+.main-content {
+    flex-grow: 1; /* Ocupa o restante do espaço horizontal */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Superior */
+.top-header {
+    background-color: #fff;
+    padding: 10px 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-logo {
+    height: 30px; /* Ajuste o tamanho do logo */
+}
+
+/* Área Central do Conteúdo */
+.content-area {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center; /* Centraliza o card horizontalmente */
+    align-items: center; /* Centraliza o card verticalmente */
+    padding: 20px;
+}
+
+/* ------------------------------------- */
+/* Card de Boas-vindas (Passo 4) */
+/* ------------------------------------- */
+
+.welcome-card-container {
+    /* Define o espaço na tela para o card para a centralização visual */
+    width: 50%; 
+    max-width: 600px;
+    height: 400px;
+    /* Este container ajuda a posicionar o card */
+    display: flex;
+    justify-content: flex-start; /* Alinha o card mais à esquerda, como no protótipo */
+    align-items: center;
+}
+
+.welcome-card {
+    /* Efeito de transparência do protótipo */
+    background-color: rgba(255, 255, 255, 0.7); /* Branco com 70% de opacidade */
+    backdrop-filter: blur(5px); /* Efeito de vidro fosco (opcional, mas moderno) */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    width: 100%;
+    /* Define a posição do card na tela */
+    margin-left: -10%; /* Ajuste fino para simular o posicionamento do protótipo */
+}
+
+.welcome-card h3 {
+    color: #000;
+    margin-top: 0;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.welcome-card hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+    margin: 10px 0;
+}
+
+.welcome-card h1 {
+    color: #000;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 0;
+}

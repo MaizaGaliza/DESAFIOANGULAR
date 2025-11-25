@@ -1,13 +1,45 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <title>Desafioangular</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema</title>
+    <link rel="stylesheet" href="styles.css"> </head>
 <body>
-  <app-root></app-root>
+    <div class="login-container">
+        <div class="image-column">
+            <img src="img/ranger1.png" alt="Ford Ranger vermelha">
+        </div>
+
+        <div class="form-column">
+            <img src="img/ford.png" alt="Logo Ford" class="ford-logo">
+            
+            <div class="login-card">
+                <h2>Boas-vindas</h2>
+                
+                <form action="/login" method="POST">
+                    <div class="input-group">
+                        <span class="icon">📧</span> 
+                        <input type="text" id="email" name="email" placeholder="Insira seu e-mail" required>
+                    </div>
+
+                    <div class="input-group">
+                        <span class="icon">🔒</span>
+                        <input type="password" id="password" name="password" placeholder="Insira sua senha" required>
+                    </div>
+
+                    <div class="toggle-group">
+                        <label for="auto-login">Logar automaticamente</label>
+                        <label class="switch">
+                            <input type="checkbox" id="auto-login" name="auto-login">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="login-button">Entrar</button>
+                </form>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

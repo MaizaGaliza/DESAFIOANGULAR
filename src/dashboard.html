@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema</title>
+    <link rel="stylesheet" href="dashboard-styles.css"> </head>
+<body>
+    
+<div class="dashboard-content">
+
+    <h1 class="dashboard-title">Dashboard FORD</h1>
+
+    <div class="metrics-area">
+        
+        <div class="card search-card">
+            <label for="vehicle-model">Veículo</label>
+            <input type="text" id="vehicle-model" placeholder="Mustang"> 
+            
+            <ul class="model-list">
+                <li>Ranger</li>
+                <li>Mustang</li>
+                <li>Bronco Sport</li>
+                </ul>
+        </div>
+
+        <div class="metric-cards-container">
+            <div class="card metric-card sales-card">
+                <p>Total de Vendas</p>
+                <span class="metric-value">1500</span> </div>
+            <div class="card metric-card connected-card">
+                <p>Conectados</p>
+                <span class="metric-value">500</span> </div>
+            <div class="card metric-card software-card">
+                <p>Update Software</p>
+                <span class="metric-value">750</span> </div>
+        </div>
+    </div>
+
+    <div class="data-display-area">
+        
+        <div class="vehicle-image-container">
+            <img src="img/mustang.png" alt="Mustang" id="selected-vehicle-image">
+        </div>
+
+        <div class="data-table-container">
+            
+            <input type="text" placeholder="Código Vín (Busca por código do veículo)" class="table-search-input">
+            
+            <table class="vehicle-data-table">
+                <thead>
+                    <tr>
+                        <th>Código Vín</th>
+                        <th>Odômetro</th>
+                        <th>Nível de Combustível</th>
+                        <th>Status</th>
+                        <th>Lat</th>
+                        <th>Long</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2FRHDUYS2Y63NHND22454</td>
+                        <td>9000km</td>
+                        <td>90%</td>
+                        <td>OK</td>
+                        <td>12.3082</td>
+                        <td>-40.3014</td>
+                    </tr>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+</body>
+ 
+</html>
